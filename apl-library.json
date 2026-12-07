@@ -1,0 +1,20 @@
+{
+  "name": "inputs",
+  "package": "inputs",
+  "version": "1.0.0",
+  "title": "مكتبة inputs — مكتبة inputs للغة APL للغة APL",
+  "description": "مكتبة inputs للغة APL. كلمات عربية للغة APL تلف حزمة inputs.",
+  "entry": "inputs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "inputs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "inputs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-inputs"
+}
