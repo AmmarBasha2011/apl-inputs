@@ -3,7 +3,7 @@
  "package": "inputs",
  "version": "1.0.0",
  "title": "مكتبة inputs للغة APL",
- "description": "مكتبة inputs للغة APL. كلمات عربية للغة APL تلف حزمة inputs.",
+ "description": "قراءة لوحة المفاتيح والفأرة وأذرع الألعاب بأسماء عربية: إضاءة الأجهزة وأحداث المفاتيح.",
  "entry": "inputs_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
