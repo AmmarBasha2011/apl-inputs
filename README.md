@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة inputs للغة APL
 
 مكتبة inputs للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `inputs`.
